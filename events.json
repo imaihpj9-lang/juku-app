@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T14:08:58.093Z",
+  "updated": "2026-12-04T09:23:17.924Z",
   "events": [
     {
       "id": "2pdao21lbp0rv0uero66a4t54g@google.com",
@@ -597,18 +597,18 @@
       "durationMin": 60
     },
     {
-      "id": "8B58ECC5-3599-4524-9DAF-2B7AC6B7433A",
-      "date": "2026-09-14",
-      "subjectId": "math",
-      "startTime": "16:30",
-      "durationMin": 540
-    },
-    {
       "id": "8CC0AB6F-6BB4-4116-9189-C138EC1C8619",
       "date": "2026-09-14",
       "subjectId": "other",
       "startTime": "16:30",
       "durationMin": 60
+    },
+    {
+      "id": "8B58ECC5-3599-4524-9DAF-2B7AC6B7433A",
+      "date": "2026-09-14",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 540
     },
     {
       "id": "27A4A2D1-EE38-410B-B78B-4E12D4B0DABD",
@@ -650,6 +650,468 @@
       "date": "2026-10-07",
       "subjectId": "other",
       "startTime": "20:00",
+      "durationMin": 60
+    },
+    {
+      "id": "552D1D3A-CECE-46D1-90B2-825026D3B095",
+      "date": "2026-12-05",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "232b6fr1a69mrclnji9127j6pb@google.com",
+      "date": "2026-12-07",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "4lo34mo65t7h968nt3qnjcbuom@google.com",
+      "date": "2026-12-07",
+      "subjectId": "math",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "157973c639sbbga2f4n8isfn1r@google.com",
+      "date": "2026-12-08",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "1e0f8v8th6rqve11ph6uoae47a@google.com",
+      "date": "2026-12-08",
+      "subjectId": "social",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "4trimkhm31iqu4q92ol39plhgl@google.com",
+      "date": "2026-12-09",
+      "subjectId": "science",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "1kr5q7024dptn0h1s5g5dm1vre@google.com",
+      "date": "2026-12-10",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "3v0j9abj9g4j997sqa5deugm8d@google.com",
+      "date": "2026-12-11",
+      "subjectId": "social",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "16he0g4dm5vqcbos0l9ti9o06k@google.com",
+      "date": "2026-12-14",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "67qtt3hia5leu5pcbl3d462d9j@google.com",
+      "date": "2026-12-14",
+      "subjectId": "social",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "42unttmgffid9di1b1ameghtse@google.com",
+      "date": "2026-12-15",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "4nbasrg4njrqdnb1uc3rkllskj@google.com",
+      "date": "2026-12-16",
+      "subjectId": "science",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "07a37kj0ritr927a1isp06ede2@google.com",
+      "date": "2026-12-17",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "1bch058lju8hm51jqrifin4uoq@google.com",
+      "date": "2026-12-18",
+      "subjectId": "social",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "3shrn018bfhr6g0p44dfs5eoet@google.com",
+      "date": "2026-12-21",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "06a933siv6mmckcl5dbennpc8p@google.com",
+      "date": "2026-12-22",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "3elkh73ceag1e9ph0vph5kdl2a@google.com",
+      "date": "2026-12-22",
+      "subjectId": "science",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "6ph436c9vraitju4ktip2h89pc@google.com",
+      "date": "2026-12-23",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "7p6i341k0ubb6crs834m4vrh7h@google.com",
+      "date": "2026-12-23",
+      "subjectId": "social",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "0mop9eflrmtlnfi54frhtp22mg@google.com",
+      "date": "2026-12-26",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "1v6ddnhnelg543f2gqlgiqpqpa@google.com",
+      "date": "2026-12-26",
+      "subjectId": "science",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "4hs70j9233a0vqtumknlp5udnm@google.com",
+      "date": "2026-12-26",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "74fdi35765k3jmffd78019blfh@google.com",
+      "date": "2026-12-28",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "5ard6hnsa0i1ilu3d62bsrtdij@google.com",
+      "date": "2026-12-28",
+      "subjectId": "social",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "702p6auamvntiqogaf156u0utu@google.com",
+      "date": "2026-12-28",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "7lhdg8u271lddh9mnoqlto1poc@google.com",
+      "date": "2026-12-29",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "2f3lvg1k4vshf6jgcanv7qq6er@google.com",
+      "date": "2026-12-29",
+      "subjectId": "science",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "6r44gs0fc5sa0hsrbi35h3euv6@google.com",
+      "date": "2026-12-29",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "06hts66ho62lsr7dk581ei1o0j@google.com",
+      "date": "2026-12-29",
+      "subjectId": "math",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "631c1b9q4g8mssam7dhe58ed5a@google.com",
+      "date": "2027-01-04",
+      "subjectId": "japanese",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "7apq3ori0qcqgt0rim6r7ks476@google.com",
+      "date": "2027-01-04",
+      "subjectId": "social",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "70tm621afeldfg8ce8tqg7nfi6@google.com",
+      "date": "2027-01-04",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "7dfcqpbhapdbautm3ssgi810jo@google.com",
+      "date": "2027-01-04",
+      "subjectId": "science",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "0km8mlu9a7e8cq5s454hrg7obd@google.com",
+      "date": "2027-01-05",
+      "subjectId": "math",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "3keho75n9u7tlaohs1nd4qafhb@google.com",
+      "date": "2027-01-05",
+      "subjectId": "science",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "6vq8eppl1gk95bbr7gt846kri4@google.com",
+      "date": "2027-01-05",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "23pt41eoushsopjv8adh0qpohl@google.com",
+      "date": "2027-01-06",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "1vbjumdk8d78n51gc1g225t1v0@google.com",
+      "date": "2027-01-06",
+      "subjectId": "social",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "06b334vh3dttodpbmoc5luitg7@google.com",
+      "date": "2027-01-06",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "3es05nikacaj48fmfh4us5fdfq@google.com",
+      "date": "2027-01-06",
+      "subjectId": "math",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "7celvti6cg4qf46j136193r5v0@google.com",
+      "date": "2027-01-07",
+      "subjectId": "math",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "2v4rvgrdcp859jcpms07b64hve@google.com",
+      "date": "2027-01-07",
+      "subjectId": "english",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "5pn2bodm0a91dgdb14nbv3n6ts@google.com",
+      "date": "2027-01-07",
+      "subjectId": "science",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "4ha34cgfo4di0ba7smr84tfl8o@google.com",
+      "date": "2027-01-08",
+      "subjectId": "japanese",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "6kvtbv0r8gsbt804rnec8m4d3g@google.com",
+      "date": "2027-01-08",
+      "subjectId": "english",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "6t0cnhipj38bp61hvdvijh4o9i@google.com",
+      "date": "2027-01-08",
+      "subjectId": "social",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "1gshcc7u5b1bmuur81b7lj3t0h@google.com",
+      "date": "2027-01-09",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "2ab15fs6o3dhghbevqm95smq2n@google.com",
+      "date": "2027-01-09",
+      "subjectId": "science",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "03hbdp7ni5m7f6o05t1lfovaaj@google.com",
+      "date": "2027-01-09",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "296h4gervlsvps8a2r0lddecvq@google.com",
+      "date": "2027-01-11",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "4j47jikhptjlutj6eppnej5k6r@google.com",
+      "date": "2027-01-11",
+      "subjectId": "japanese",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "1g58j8ctjmq3miobtabbm87uh7@google.com",
+      "date": "2027-01-11",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "0eon7fk0hfvnodqt2uss42vrb5@google.com",
+      "date": "2027-01-12",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "442sljslga3k2lat7i9i6d3v28@google.com",
+      "date": "2027-01-12",
+      "subjectId": "social",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "65ajhm2l815ggkc181ft8cef3a@google.com",
+      "date": "2027-01-13",
+      "subjectId": "science",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "41gpsg5jpodmpho7aqce375g0c@google.com",
+      "date": "2027-01-14",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "4eno886bt32gr3jaf7vje9bj0f@google.com",
+      "date": "2027-01-15",
+      "subjectId": "social",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "2r3mcsl4k347l6b2krgb99hh1v@google.com",
+      "date": "2027-01-16",
+      "subjectId": "english",
+      "startTime": "13:10",
+      "durationMin": 90
+    },
+    {
+      "id": "2gv0qe0n0eu1hbord47hm2ie81@google.com",
+      "date": "2027-01-16",
+      "subjectId": "science",
+      "startTime": "14:50",
+      "durationMin": 90
+    },
+    {
+      "id": "4u1df783sbjo2muqpgkaea3g0o@google.com",
+      "date": "2027-01-16",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "7oct6258e9l9u35n03jongrkos@google.com",
+      "date": "2027-01-18",
+      "subjectId": "math",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "0sjdpv56n5dtom2s44p3edurrd@google.com",
+      "date": "2027-01-19",
+      "subjectId": "science",
+      "startTime": "16:30",
+      "durationMin": 90
+    },
+    {
+      "id": "1rgsb3coajocdkcp3s8rm07btq@google.com",
+      "date": "2027-01-19",
+      "subjectId": "social",
+      "startTime": "18:10",
+      "durationMin": 90
+    },
+    {
+      "id": "5vcn7vohnkt36rfb4dge3aetdk@google.com",
+      "date": "2027-01-20",
+      "subjectId": "japanese",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "7acqoga2ojf3uudlnfco6el4mg@google.com",
+      "date": "2027-01-21",
+      "subjectId": "english",
+      "startTime": "16:30",
+      "durationMin": 60
+    },
+    {
+      "id": "2fatv1rgo8rj4t9e7d7n6jft42@google.com",
+      "date": "2027-01-22",
+      "subjectId": "social",
+      "startTime": "16:30",
       "durationMin": 60
     }
   ]
