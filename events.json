@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:59:59.110Z",
+  "updated": "2027-01-02T04:05:31.390Z",
   "events": [
     {
       "id": "2pdao21lbp0rv0uero66a4t54g@google.com",
@@ -104,13 +104,6 @@
       "date": "2026-07-24",
       "subjectId": "math",
       "startTime": "13:10",
-      "durationMin": 90
-    },
-    {
-      "id": "2nir3f912prc8j2jod614255pi@google.com",
-      "date": "2026-07-24",
-      "subjectId": "science",
-      "startTime": "14:50",
       "durationMin": 90
     },
     {
@@ -300,13 +293,6 @@
       "date": "2026-08-05",
       "subjectId": "social",
       "startTime": "16:30",
-      "durationMin": 90
-    },
-    {
-      "id": "3vi77kj3rn9v8ft8l0hj2vu3tn@google.com",
-      "date": "2026-08-06",
-      "subjectId": "math",
-      "startTime": "13:10",
       "durationMin": 90
     },
     {
@@ -597,18 +583,18 @@
       "durationMin": 60
     },
     {
-      "id": "8CC0AB6F-6BB4-4116-9189-C138EC1C8619",
-      "date": "2026-09-14",
-      "subjectId": "other",
-      "startTime": "16:30",
-      "durationMin": 60
-    },
-    {
       "id": "8B58ECC5-3599-4524-9DAF-2B7AC6B7433A",
       "date": "2026-09-14",
       "subjectId": "math",
       "startTime": "16:30",
       "durationMin": 540
+    },
+    {
+      "id": "8CC0AB6F-6BB4-4116-9189-C138EC1C8619",
+      "date": "2026-09-14",
+      "subjectId": "other",
+      "startTime": "16:30",
+      "durationMin": 60
     },
     {
       "id": "27A4A2D1-EE38-410B-B78B-4E12D4B0DABD",
